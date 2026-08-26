@@ -59,8 +59,3 @@ Florencia Francos
 
 ## Cómo verlo
 Abrí `index.html` en el navegador, o usá la extensión **Live Server** en VS Code para verlo con recarga automática.
-
-Si querés modificar los estilos, corré el compilador de SCSS en modo watch:
-```bash
-npx sass --watch scss/main.scss:styles.css
-```
