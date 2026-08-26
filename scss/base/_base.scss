@@ -1,0 +1,77 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: $colorFondo;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+p {
+  font-family: $fontLato;
+  font-size: 20px;
+  padding: 10px;
+}
+
+h1 {
+  color: $colorH1;
+  font-family: $fontRoboto;
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+h2 {
+  color: $colorH2;
+  font-family: $fontLato;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: left;
+  justify-content: center;
+  padding: 10px;
+}
+h2.animate__animated {
+  animation-duration: 1s !important;
+}
+
+h1.animate__animated {
+  animation-duration: 1s !important;
+}
+.intro {
+  color: $colorTextoOscuro;
+  font-family: $fontLato;
+  font-size: 1rem;
+  padding: 0;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  padding: 10px;
+
+  @include tabletUp {
+    height: 500px;
+    padding: 15px;
+  }
+}

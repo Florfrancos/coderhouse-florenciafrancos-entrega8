@@ -1,0 +1,12 @@
+    @use "../utilities/variables" as *;
+
+.imagen-principal {
+  text-align: center;
+  padding: 10px;
+
+  img {
+    width: 300px;
+    height: auto;
+    max-width: 100%;
+  }
+}

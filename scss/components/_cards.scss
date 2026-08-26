@@ -1,0 +1,152 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+ .tarjeta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+  perspective: 1000px;
+
+  @include desktopUp {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+  }
+
+  h3 {
+    background: $gradienteradial;
+    color: $colorTextoOscuro;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid $colorTextoOscuro;
+    font-size: 1.2rem;
+    transition: transform 0.1s ease;
+
+    &:hover {
+      transform: rotateX(5deg) rotateY(5deg);
+    }
+  }
+}
+
+
+.habilidades-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+
+  @include desktopUp {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+  }
+}
+
+.habilidades {
+  color: $colorLetras;
+  font-family: $fontLato;
+  padding: 10px;
+  margin: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+
+  li {
+    background-color: $colorPrimario;
+    padding: 20px;
+    text-align: center;
+    list-style: none;
+    border-radius: 8px;
+    border: 2px solid $colorTextoOscuro;
+  }
+
+  @include tabletUp {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  @include desktopUp {
+    grid-template-columns: 1fr;
+  }
+}
+
+.proyectos {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "intro" "lista";
+  gap: 20px;
+  padding: 20px;
+
+  .intro {
+    grid-area: intro;
+  }
+
+  .proyectos-lista {
+    grid-area: lista;
+  }
+
+  @include desktopUp {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "intro lista";
+    align-items: center;
+  }
+}
+
+.proyectos-lista {
+  color: $colorTextoOscuro;
+  font-family: $fontLato;
+  list-style: none;
+  display: grid;
+  grid-auto-rows: min-content;
+  gap: 10px;
+  padding-left: 0;
+  align-content: start;
+
+  li {
+    background-color: $colorPrimario;
+    color: $colorLetras;
+    padding: 10px 15px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid $colorTextoOscuro;
+  }
+
+  @include tabletUp {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @include desktopUp {
+    grid-template-columns: 1fr;
+    padding: 10px 15px;
+  }
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  justify-content: space-between;
+
+  .card img {
+    height: 150px;
+    object-fit: contain;
+    padding: 15px;
+  }
+
+  .card.animate__animated {
+    animation-duration: 0.8s !important;
+  }
+
+  @include tabletUp {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+
+  @include desktopUp {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
