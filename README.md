@@ -58,4 +58,4 @@ Florencia Francos
 - **Cards de imágenes** en la página de proyectos.
 
 ## Cómo verlo
-Abrí `index.html` en el navegador, o usá la extensión **Live Server** en VS Code para verlo con recarga automática.
+Abrí `index.html` en el navegador, o usá la extensión **Live Server** en VS Code para verlo con recarga automática..
